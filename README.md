@@ -2,15 +2,14 @@
 
 ### Description
 
-A platform for managing blocks.
+A platform for managing block expenses.
 
 #### User Roles:
-* **Admin:** As an *Admin* you can create *Blocks*, *Flats*, *Tenants*, *Owners*, *Multipliers*, *Managers*, *Viewers*, *Manager Periods*
+* **Manager:** View *Manager Periods*, create *Expenses*, get total *Expenses* report and send individual *Expenses* report email to *Tenant* or *Owner*
 
-* **Manager:** As a *Manager* you can view info for the *Blocks* you manage, create *Expenses*, get pdf report and send *Expenses* to *Tenants* and *Owners* through email
+* **Viewer:** View *Block* information (A *Viewer* user is provided to all *Tenants* and *Owners* of a *Block*)
 
-* **Viewer:** *Tenants* and *Owners* of a *Block* can log in with a *Viewer* user to view *Block's* info
-
+* **Admin:** Create *Blocks*, *Flats*, *Tenants*, *Owners*, *Multipliers*, *Managers*, *Viewers*, *Manager Periods*
 ---
 
 ### Instructions
@@ -51,4 +50,4 @@ docker compose -f block_management_compose.yml down
 You can logout from **"Authorize"** and execute from step 2 with another user with a different role to access services available only to Manager and Viewer
 
 #### Connect to the database:
-* Connect to **postgres** database at **localhost** with password `postgres-12345`
+* Connect to **postgres** database at **localhost** with `postgres-12345`
