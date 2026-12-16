@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: changelog-10
+      author: panos
+      changes:
+        - sql: |
+            delete from role_authority where role_id = '1ff137c9-2314-48ba-94c0-b59872fb6174' and authority_id = '7ec0f02e-62ac-4fb3-9c6b-c71b3f3d6a2d';
+            delete from role_authority where role_id = 'e2cc9ce5-9bfe-4b5b-9c9a-5a2bff2d052d' and authority_id = '7ec0f02e-62ac-4fb3-9c6b-c71b3f3d6a2d';
